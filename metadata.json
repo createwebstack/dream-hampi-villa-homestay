@@ -1,0 +1,6 @@
+{
+  "name": "DREAM HAMPI VILLA & HOMESTAY",
+  "description": "Spacious, clean and comfortable rooms for a peaceful stay at DREAM HAMPI VILLA & HOMESTAY in Hampi, Karnataka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
