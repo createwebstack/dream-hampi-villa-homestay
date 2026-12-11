@@ -1,3 +1,4 @@
+
 /**
  * CENTRAL PROPERTY CONFIGURATION
  * ---------------------------------------------------------------------------
@@ -5,6 +6,8 @@
  * color-enhanced assets in AVIF, WebP, and JPEG under /assets/optimized/
  * while preserving original files in /assets/originals/.
  */
+
+const BASE = import.meta.env.BASE_URL;
 
 export interface RoomPhotoItem {
   id: string;
@@ -56,7 +59,7 @@ export const propertyConfig = {
     phoneDisplay: '',
     phoneHref: '',
     email: '',
-    whatsappNumber: '916364067964', // 06364067964 formatted with India country code for wa.me
+    whatsappNumber: '916364067964',
     whatsappDisplay: '06364067964',
     whatsappDefaultMessage:
       'Hello DREAM HAMPI VILLA & HOMESTAY, I would like to enquire about room availability and stay details.',
@@ -79,56 +82,59 @@ export const propertyConfig = {
   },
 
   media: {
-    // 4x upscaled authentic photos of DREAM HAMPI VILLA & HOMESTAY (2056px wide)
-    roomTerracotta: '/assets/optimized/room_terracotta_4x.jpg',
-    roomCharcoalBed: '/assets/optimized/room_charcoal_bed_4x.jpg',
-    roomCeilingGlow: '/assets/optimized/room_ceiling_glow_4x.jpg',
-    roomFamilyHall: '/assets/optimized/room_family_hall_4x.jpg',
-    villaExterior: '/assets/optimized/villa_exterior_4x.jpg',
-    buddhaStoneWall: '/assets/optimized/buddha_stone_wall_4x.jpg',
-    balconySitout: '/assets/optimized/balcony_sitout_4x.jpg',
-    // High-resolution iconic Hampi monuments & golden-hour hero landscape
-    heroGoldenHour: '/src/assets/images/hero_hampi_golden_hour_1796882059442.jpg',
-    hampiTankSunset: '/src/assets/images/royal_pushkarani_hampi_1796879134121.jpg',
-    hampiVirupaksha: '/src/assets/images/virupaksha_temple_hampi_1796879134839.jpg',
-    hampiTemple: '/assets/optimized/hampi_stone_chariot_4x.jpg',
-    hampiSunset: '/src/assets/images/matanga_sunset_hampi_1796879135938.jpg',
+    // Authentic property photographs
+    roomTerracotta: `${BASE}assets/optimized/room_terracotta_4x.jpg`,
+    roomCharcoalBed: `${BASE}assets/optimized/room_charcoal_bed_4x.jpg`,
+    roomCeilingGlow: `${BASE}assets/optimized/room_ceiling_glow_4x.jpg`,
+    roomFamilyHall: `${BASE}assets/optimized/room_family_hall_4x.jpg`,
+    villaExterior: `${BASE}assets/optimized/villa_exterior_4x.jpg`,
+    buddhaStoneWall: `${BASE}assets/optimized/buddha_stone_wall_4x.jpg`,
+    balconySitout: `${BASE}assets/optimized/balcony_sitout_4x.jpg`,
+
+    // Hampi photographs
+    heroGoldenHour: `${BASE}src/assets/images/hero_hampi_golden_hour_1796882059442.jpg`,
+    hampiTankSunset: `${BASE}src/assets/images/royal_pushkarani_hampi_1796879134121.jpg`,
+    hampiVirupaksha: `${BASE}src/assets/images/virupaksha_temple_hampi_1796879134839.jpg`,
+    hampiTemple: `${BASE}assets/optimized/hampi_stone_chariot_4x.jpg`,
+    hampiSunset: `${BASE}src/assets/images/matanga_sunset_hampi_1796879135938.jpg`,
   },
 
-  // Rooms showcase configuration (supports continuous auto + manual scrolling)
+  // Rooms showcase configuration
   roomsSection: {
     heading: 'Our Rooms',
     subtitle: 'Spacious, Clean and Comfortable Rooms for a Perfect Stay',
     tariffNote: 'Room availability and stay tariffs are shared directly upon enquiry.',
+
     featured: {
       id: 'hero-villa-exterior',
       label: 'DREAM HAMPI VILLA & HOMESTAY',
-      image: '/assets/optimized/villa_exterior_4x.jpg',
+      image: `${BASE}assets/optimized/villa_exterior_4x.jpg`,
       alt: 'Exterior view of DREAM HAMPI VILLA & HOMESTAY surrounded by lush greenery in Hampi',
     } as RoomPhotoItem,
+
     items: [
       {
         id: 'room-view-1',
         label: 'Room 01',
-        image: '/assets/optimized/room_terracotta_4x.jpg',
+        image: `${BASE}assets/optimized/room_terracotta_4x.jpg`,
         alt: 'Bedroom with terracotta accent wall, twin and double bed at DREAM HAMPI VILLA & HOMESTAY',
       },
       {
         id: 'room-view-2',
         label: 'Room 02',
-        image: '/assets/optimized/room_charcoal_bed_4x.jpg',
+        image: `${BASE}assets/optimized/room_charcoal_bed_4x.jpg`,
         alt: 'Queen bedroom with charcoal feature wall and bedside table at DREAM HAMPI VILLA & HOMESTAY',
       },
       {
         id: 'room-view-3',
         label: 'Room 03',
-        image: '/assets/optimized/room_ceiling_glow_4x.jpg',
+        image: `${BASE}assets/optimized/room_ceiling_glow_4x.jpg`,
         alt: 'Bedroom with geometric wooden ceiling and warm cove lighting at DREAM HAMPI VILLA & HOMESTAY',
       },
       {
         id: 'room-view-4',
         label: 'Room 04',
-        image: '/assets/optimized/room_family_hall_4x.jpg',
+        image: `${BASE}assets/optimized/room_family_hall_4x.jpg`,
         alt: 'Spacious family room opening onto a balcony swing at DREAM HAMPI VILLA & HOMESTAY',
       },
     ] as RoomPhotoItem[],
@@ -142,7 +148,7 @@ export const propertyConfig = {
       title: 'Guest Room — Ambient Ceiling Suite',
       category: 'Rooms',
       caption: 'Hand-crafted geometric wood ceiling lighting at DREAM HAMPI VILLA & HOMESTAY.',
-      image: '/assets/optimized/room_ceiling_glow_4x.jpg',
+      image: `${BASE}assets/optimized/room_ceiling_glow_4x.jpg`,
       aspectClass: 'aspect-[4/3]',
     },
     {
@@ -150,7 +156,7 @@ export const propertyConfig = {
       title: 'Spacious Family Room & Swing Sit-Out',
       category: 'Rooms',
       caption: 'Expansive family accommodation opening onto a sunlit balcony swing.',
-      image: '/assets/optimized/room_family_hall_4x.jpg',
+      image: `${BASE}assets/optimized/room_family_hall_4x.jpg`,
       aspectClass: 'aspect-[4/3]',
     },
     {
@@ -158,7 +164,7 @@ export const propertyConfig = {
       title: 'DREAM HAMPI VILLA & HOMESTAY Exterior',
       category: 'Villa',
       caption: 'Two-storey homestay facade surrounded by greenery in Hampi.',
-      image: '/assets/optimized/villa_exterior_4x.jpg',
+      image: `${BASE}assets/optimized/villa_exterior_4x.jpg`,
       aspectClass: 'aspect-[4/3]',
     },
     {
@@ -166,7 +172,7 @@ export const propertyConfig = {
       title: 'Serene Stone Relief Feature Wall',
       category: 'Villa',
       caption: 'Tranquil carved relief wall welcoming guests inside DREAM HAMPI VILLA & HOMESTAY.',
-      image: '/assets/optimized/buddha_stone_wall_4x.jpg',
+      image: `${BASE}assets/optimized/buddha_stone_wall_4x.jpg`,
       aspectClass: 'aspect-[4/3]',
     },
   ] as GalleryItem[],
@@ -181,7 +187,7 @@ export const propertyConfig = {
       description:
         'Walk beneath soaring carved mandapas, the iconic Stone Chariot, and musical granite pillars that have stood at the heart of the Vijayanagara Empire for centuries.',
       bestTime: '',
-      image: '/assets/optimized/hampi_stone_chariot_4x.jpg',
+      image: `${BASE}assets/optimized/hampi_stone_chariot_4x.jpg`,
       highlights: [
         'Iconic Stone Chariot courtyard',
         'Queen’s Bath & Lotus Mahal nearby',
@@ -197,7 +203,7 @@ export const propertyConfig = {
       description:
         'Begin at dawn as temple bells echo across the ancient Hampi Bazaar colonnade. Experience one of India’s oldest continuously active temples beside the Tungabhadra River.',
       bestTime: '',
-      image: '/src/assets/images/virupaksha_temple_hampi_1796879134839.jpg',
+      image: `${BASE}src/assets/images/virupaksha_temple_hampi_1796879134839.jpg`,
       highlights: [
         'Towering eastern Gopuram',
         'Riverside ghats & stone pavilions',
@@ -213,7 +219,7 @@ export const propertyConfig = {
       description:
         'Witness twilight turn Hampi’s stepped temple tanks into quiet mirrors reflecting pillared pavilions and luminous evening skies.',
       bestTime: '',
-      image: '/src/assets/images/royal_pushkarani_hampi_1796879134121.jpg',
+      image: `${BASE}src/assets/images/royal_pushkarani_hampi_1796879134121.jpg`,
       highlights: [
         'Stepped Vijayanagara stone tanks',
         'Mirror-still sunset reflections',
@@ -229,7 +235,7 @@ export const propertyConfig = {
       description:
         'Climb weathered granite steps above the valley as warm amber sunlight transforms Hampi’s boulder hills, banana plantations, and river bends into quiet gold.',
       bestTime: '',
-      image: '/src/assets/images/matanga_sunset_hampi_1796879135938.jpg',
+      image: `${BASE}src/assets/images/matanga_sunset_hampi_1796879135938.jpg`,
       highlights: [
         '360° panoramic ridge vistas',
         'Achyutaraya Temple valley views',
